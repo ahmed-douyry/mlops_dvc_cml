@@ -12,6 +12,7 @@ permissions:
 jobs:
   run-pipeline:
     runs-on: ubuntu-latest
+    environment: chapitr4
     env:
       REPO_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
